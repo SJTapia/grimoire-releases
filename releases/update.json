@@ -1,11 +1,11 @@
 {
-  "version": "2.9.1",
-  "notes": "GrymmScript Rollout Production Stable v2.9.1. Optimized multi-pane store architectures initialized.",
-  "pub_date": "2026-12-05T16:13:44.814Z",
+  "version": "2.9.2",
+  "notes": "GrymmScript Rollout Production Stable v2.9.2. Optimized multi-pane store architectures initialized.",
+  "pub_date": "2026-12-05T18:28:47.772Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNG1pdWd0Z0dHNkQrYUt0SEEyY3RSOTdUazE3Mk44T2RHS2hNcm8vMFllbFJ5dFk2eUhoQ1ZsVkhUcFJxa1VEUjdzbVFXVVZHSWpuVkxZOXpGZ25rbENibk45VndRM1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg3MjI0CWZpbGU6R3J5bW1TY3JpcHRfMi45LjFfeDY0X2VuLVVTLm1zaQppN2J1ZVMyNzgzWW5WMjNTenVESlprNnBId1VUeXFxVVlyOCtraEZqa0RIYjR1RFpQZ0FtR1oxZTlEYnB0SWxwbUdZdG5XKzJ5VDA2dFNYKzlETEVEdz09Cg==",
-      "url": "https://github.com/SJTapia/grimoire-releases/releases/download/v2.9.1/GrymmScript_2.9.1_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNG1pdWd0Z0dHNkljTElHVmRXbncxSHNiRk9WK3MyYVhsSFZzaW9zazlxTWZkT043bmVvdWhYMDlTOUc4d0Fkd29FMGV3Y056ZERRN0Vrc1Z6Qzd1N3hvajRuUnNFMUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk1MzI3CWZpbGU6R3J5bW1TY3JpcHRfMi45LjJfeDY0X2VuLVVTLm1zaQpicVBCRWZIanJmMSs0MlhCaVdaTDZCOExzeUI4V2RqcnVuclIvWWxZQmV1aVRWZDVTM213ZGwra21BRWZyaVN5cXRpK1QzSnVJdXc1N3MrdW1CODZEUT09Cg==",
+      "url": "https://github.com/SJTapia/grimoire-releases/releases/download/v2.9.2/GrymmScript_2.9.2_x64_en-US.msi"
     }
   }
 }
